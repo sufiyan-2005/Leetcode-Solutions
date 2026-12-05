@@ -9,12 +9,12 @@ class Solution {
                 count[nums[i+1]]++;
             }
         }
-        
         for(int i=0; i<count.length; i++){
             if(count[i] > count[ans]){
                 ans = i;
             }
         }
+
         return ans;
     }
 }
