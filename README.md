@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/2596-check-knight-tour-configuration) |
 | [2965-find-missing-and-repeated-values](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3219-minimum-cost-for-cutting-cake-ii](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3219-minimum-cost-for-cutting-cake-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Binary Search
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
+| [3219-minimum-cost-for-cutting-cake-ii](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3219-minimum-cost-for-cutting-cake-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1200-minimum-absolute-difference](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1200-minimum-absolute-difference) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3219-minimum-cost-for-cutting-cake-ii](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3219-minimum-cost-for-cutting-cake-ii) |
 ## String
 |  |
 | ------- |
