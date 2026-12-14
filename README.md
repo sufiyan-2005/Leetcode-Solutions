@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
+| [1903-largest-odd-number-in-string](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [3219-minimum-cost-for-cutting-cake-ii](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3219-minimum-cost-for-cutting-cake-ii) |
 ## Hash Table
 |  |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0836-rectangle-overlap) |
 | [0932-beautiful-array](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0932-beautiful-array) |
 | [1688-count-of-matches-in-tournament](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [1903-largest-odd-number-in-string](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3870-count-commas-in-range](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1903-largest-odd-number-in-string](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## String Matching
 |  |
