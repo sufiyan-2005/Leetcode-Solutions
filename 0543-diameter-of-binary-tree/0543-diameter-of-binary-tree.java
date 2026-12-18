@@ -15,6 +15,7 @@ class Solution {
         int rightPath =  height(root.right);
 
         diameter = Math.max(diameter , leftPath + rightPath);
-        return Math.max(leftPath , rightPath) + 1;
+        // self diameter -> Math.max(leftPath , rightPath) + 1
+        return Math.max(leftPath , rightPath) + 1;  
     }
 }
