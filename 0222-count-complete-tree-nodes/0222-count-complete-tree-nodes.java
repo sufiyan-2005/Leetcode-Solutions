@@ -11,7 +11,8 @@ class Solution {
             return (1 << leftHeight) - 1;
         }
 
-        return 1 + countNodes(root.left) + countNodes(root.right);
+        int totalCount = countNodes(root.left) + countNodes(root.right) + 1;
+        return totalCount;
     }
 
 
