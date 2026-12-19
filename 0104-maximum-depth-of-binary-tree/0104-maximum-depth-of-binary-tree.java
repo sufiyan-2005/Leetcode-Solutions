@@ -7,7 +7,6 @@ class Solution {
         int leftHeight = maxDepth(root.left);
         int rightHeight = maxDepth(root.right);
 
-        int height = Math.max(leftHeight , rightHeight) + 1;
-        return height;
+        return Math.max(leftHeight, rightHeight) + 1;
     }
 }
