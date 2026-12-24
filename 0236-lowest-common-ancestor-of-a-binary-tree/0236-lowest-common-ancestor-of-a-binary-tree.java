@@ -2,13 +2,8 @@ class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
         //optimal soln -> time : O(N) and Space : O(N)
 
-        //base case
-        if(root == null){
-            return null;
-        }
-
         // in this case the LCA is root , so return root
-        if(root.val == p.val || root.val == q.val){
+        if(root == null || root.val == p.val || root.val == q.val){
             return root;
         }
 
