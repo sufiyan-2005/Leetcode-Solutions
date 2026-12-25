@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0365-water-and-jug-problem](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0365-water-and-jug-problem](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0173-binary-search-tree-iterator](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0222-count-complete-tree-nodes) |
@@ -510,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0173-binary-search-tree-iterator](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/sufiyan-2005/Leetcode-Solutions/tree/master/0222-count-complete-tree-nodes) |
