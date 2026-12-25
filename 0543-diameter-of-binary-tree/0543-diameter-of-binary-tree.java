@@ -15,7 +15,10 @@ class Solution {
         int rightPath =  height(root.right);
 
         diameter = Math.max(diameter , leftPath + rightPath);
-        // self diameter -> Math.max(leftPath , rightPath) + 1
+        
+        // self diameter
+        //Ye current node ki height return karega, taaki parent node apni height calculate kar sake
+        // -> Math.max(leftPath , rightPath) + 1
         return Math.max(leftPath , rightPath) + 1;  
     }
 }
