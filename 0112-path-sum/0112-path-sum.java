@@ -3,12 +3,10 @@ class Solution {
         if(root == null){
             return false;
         }
-
         if(root.left == null && root.right == null){
             return root.val == targetSum;
         }
 
-        int totalSum = root.val;
-        return hasPathSum(root.left , targetSum - totalSum) || hasPathSum(root.right , targetSum - totalSum);
+        return hasPathSum(root.left ,targetSum - root.val) || hasPathSum(root.right ,targetSum - root.val);
     }
 }
