@@ -19,7 +19,6 @@ class Solution {
         if(root.left == null && root.right == null){
             if(root.val == targetSum){
                 allAns.add(new ArrayList<>(ans));
-                
             }
             ans.remove(ans.size()-1);
             return;
