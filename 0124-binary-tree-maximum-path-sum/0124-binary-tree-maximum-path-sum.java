@@ -12,6 +12,7 @@ class Solution {
 
         ans = Math.max(ans , root.val + left + right);
 
+        //we want to return single path going above
         return root.val + Math.max(left , right);
     }
 
