@@ -1,5 +1,6 @@
 class Solution {
-    public String helper(TreeNode root , HashMap<String , Integer> map ,List<TreeNode> ans){
+
+    public String helper(TreeNode root , HashMap<String , Integer> map , List<TreeNode> ans){
         if(root == null){
             return "?";
         }
@@ -7,7 +8,7 @@ class Solution {
         String left = helper(root.left , map , ans);
         String right = helper(root.right , map , ans);
 
-        String pattern = Integer.toString( root.val ) + "#" + left + "#" + right + "#";
+       String pattern = Integer.toString( root.val ) + "#" + left + "#" + right + "#";
 
         if(map.containsKey(pattern) == false){
             map.put(pattern , 1);
@@ -21,12 +22,10 @@ class Solution {
     }
 
     public List<TreeNode> findDuplicateSubtrees(TreeNode root) { // # => difference , ? => null
+       HashMap<String , Integer> map = new HashMap<>();
+       List<TreeNode> ans = new ArrayList<>();
 
-    HashMap<String , Integer> map = new HashMap<>();
-    List<TreeNode> ans = new ArrayList<>();
-
-    helper(root , map , ans);
-    return ans;
-
-    }
+       helper(root , map , ans);
+       return ans;
+    } 
 }
