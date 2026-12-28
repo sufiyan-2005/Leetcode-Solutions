@@ -1,13 +1,11 @@
 class Solution {
     public boolean isSameTree(TreeNode p, TreeNode q) {
 
-         // Both trees are empty
-        if (p == null && q == null) {
+        if(p == null && q == null){
             return true;
         }
 
-        //one tree condtion
-        if (p == null || q == null) {
+        if(p == null || q == null){
             return false;
         }
 
@@ -15,10 +13,9 @@ class Solution {
             return false;
         }
 
-        boolean left = isSameTree(p.left , q.left);
-        boolean right = isSameTree(p.right , q.right);
+        boolean left = isSameTree( p.left , q.left );
+        boolean right = isSameTree( p.right, q.right );
 
-    
-        return left && right;
+        return left && right;  
     }
 }
