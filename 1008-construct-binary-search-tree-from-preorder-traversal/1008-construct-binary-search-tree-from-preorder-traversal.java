@@ -7,25 +7,22 @@ class Solution {
     }
 
     public TreeNode buildTree(int[] preorder , int min , int max){
-
         if(idx >= preorder.length){
             return null;
         }
 
         int val = preorder[idx];
 
-        if(val <= min || val >= max){
+        if(val >= max || val <= min){
             return null;
         }
-        
-        // if not null then create new node
-        TreeNode newNode = new TreeNode(preorder[idx]);
+
+
+        TreeNode newNode = new TreeNode(val);
         idx++;
 
-        // creating left subtree
         newNode.left = buildTree(preorder , min , val);
 
-        // creating right subtree
         newNode.right = buildTree(preorder , val , max);
 
         return newNode;
